@@ -1,0 +1,28 @@
+By Praveen Singh !!!
+# Traffic Light Controller API
+
+## Features
+- Multi-intersection traffic support
+- No conflicting green lights
+- Pause/Resume
+- Timing history persistence
+- H2 database
+- Unit tested
+
+## Tech Stack
+- Java 17
+- Spring Boot 3
+- JPA
+- H2
+- JUnit 5
+
+## Run
+
+mvn clean install
+mvn spring-boot:run
+
+## API Endpoints
+
+POST   /api/traffic/{id}
+GET    /api/traffic/{id}
+GET    /api/traffic/{id}/history
